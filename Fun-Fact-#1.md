@@ -1,0 +1,1 @@
+Apakah kamu tahu? Ternyata ShiroMD ini ada kakanya loh! Yaitu bernama ShiroBotz! Kamu bisa coba botnya dengan [klik disini](https://wa.me/6285778448141?text=.menu)
